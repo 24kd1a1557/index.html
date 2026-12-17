@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lendi Institute – Department of CSE</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Welcome to Lendi Institute</h1>
+        <h2>Department of CSE</h2>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#timetable">Timetable</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Us</h2>
+
+            <p>
+                Lendi Institute aims to produce globally competent,
+                value-driven technocrats and support student growth
+                through infrastructure, research and ethical education.
+            </p>
+
+            <p>
+                <b>Quality Education</b>
+                <i>Technical Skills</i>
+                <mark>Better Future</mark>
+            </p>
+
+            <p>Water Formula: H<sub>2</sub>O</p>
+            <p>Mathematics: X<sup>2</sup></p>
+        </section>
+
+        <hr>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>Our Departments</h2>
+
+            <h3>Steps to Join</h3>
+            <ol>
+                <li>Apply Online</li>
+                <li>Attend Counselling</li>
+                <li>Complete Admission</li>
+            </ol>
+
+            <h3>Available Courses</h3>
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>HTML</li>
+            </ul>
+
+            <h3>Department Details</h3>
+            <dl>
+                <dt>CSE</dt>
+                <dd>Computer Science and Engineering</dd>
+
+                <dt>ECE</dt>
+                <dd>Electronics and Communication Engineering</dd>
+
+                <dt>MECH</dt>
+                <dd>Mechanical Engineering</dd>
+            </dl>
+
+            <h3>Database Lab</h3>
+            <ul>
+                <li>Database Lab
+                    <ul>
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                    </ul>
+                </li>
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- Image and External Link -->
+        <section>
+            <h2>College Campus</h2>
+
+            <img src="college.jpg"
+                 alt="College campus"
+                 width="300">
+
+            <p>
+                Visit
+                <a href="https://www.w3.org"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    W3C website
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Timetable -->
+        <section id="timetable">
+            <h2>College Timetable</h2>
+
+            <table border="1">
+                <caption>Department of CSE Timetable</caption>
+
+                <tr>
+                    <th>Day</th>
+                    <th>9 AM - 10 AM</th>
+                    <th>10 AM - 11 AM</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>HTML</td>
+                    <td>Python</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td rowspan="2">Project work</td>
+                    <td>Java</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>DBMS</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td colspan="2">Seminar and Library</td>
+                </tr>
+
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Enquiry Form -->
+        <section id="contact">
+            <h2>Student Enquiry Form</h2>
+
+            <form>
+
+                <label for="name">Student Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <br><br>
+
+                Gender:
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+
+                <br><br>
+
+                Courses:
+                <input type="checkbox" name="course" value="Python"> Python
+                <input type="checkbox" name="course" value="Java"> Java
+
+                <br><br>
+
+                <label for="department">Department:</label>
+                <select id="department" name="department">
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="MECH">MECH</option>
+                </select>
+
+                <br><br>
+
+                <label for="message">Message:</label>
+                <br>
+
+                <textarea id="message" name="message"
+                          rows="4" cols="30"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Send">
+                <input type="reset" value="Clear">
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright 2026 Lendi Institute</p>
+        <p>Department of CSE</p>
+    </footer>
+
+</body>
+</html>
